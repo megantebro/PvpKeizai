@@ -1,0 +1,4 @@
+name: pvpKeizai
+version: '1.0-SNAPSHOT'
+main: lobby.pvpKeizai.PvpKeizai
+api-version: '1.20'
